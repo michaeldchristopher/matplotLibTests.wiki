@@ -1,10 +1,14 @@
-Welcome to the matplotLibTests wiki!
+## Welcome to the matplotLibTests wiki!
 
-Links
+***
 
-Screenshots
+[[Links]]
 
-Tidbits
+[[Screenshots]]
+
+[[Tidbits]]
+
+
 
 
 
